@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: perma-check-in
+  version: 1.0.0
+  display_name: PERMA Check-In
+  description: Kurzes Diagnoseinstrument fuer Stimmung und Motivation. Erfasst die aktuelle Lage ueber 5 Mini-Fragen (Positive
+    Emotion, Engagement, Relationships, Meaning, Accomplishment).
+  repository: https://github.com/philippfrenzel/perma-check-in
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+  - perma
+  - diagnostic
+  - check-in
+  - coaching
+  - wellbeing
+spec:
+  skills:
+  - name: perma-check-in
+    display_name: PERMA Check-In
+    description: Kurzes Diagnoseinstrument fuer Stimmung und Motivation. Erfasst die aktuelle Lage ueber 5 Mini-Fragen (Positive
+      Emotion, Engagement, Relationships, Meaning, Accomplishment).
+    path: ./skills/SKILL.md
+    tags:
+    - perma
+    - diagnose
+    - check-in
